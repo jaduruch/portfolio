@@ -1,0 +1,32 @@
+# Dependencies
+/node_modules/
+
+# SvelteKit and build output
+/.svelte-kit/
+/build/
+/dist/
+/.vite/
+
+# Generated website files in the repository root
+/_app/
+/index.html
+/favicon.svg
+/mathlive/
+/color-spaces/
+/matrix-playground/
+/scientific-calculator/
+/sorting-algorithm-visualisation/
+/led-sorting-algorithms/
+
+# Local environment variables (keep example files)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+._*
